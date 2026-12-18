@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font: 18px/1.4 system-ui, -apple-system, sans-serif;
+  background: #f4f6fa;
+  color: #1a1a1a;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+h1 {
+  font-size: 1.4em;
+  margin: 8px 0 24px;
+}
+
+.wait {
+  margin-top: 40vh;
+  text-align: center;
+  color: #666;
+}
+
+.option {
+  display: block;
+  width: 100%;
+  margin: 0 0 12px;
+  padding: 16px;
+  font: inherit;
+  text-align: left;
+  border: 2px solid #2a76dd;
+  border-radius: 12px;
+  background: #fff;
+  color: #2a76dd;
+}
+
+.option.selected {
+  background: #2a76dd;
+  color: #fff;
+}
+
+form .option {
+  text-align: center;
+}
+
+input {
+  display: block;
+  width: 100%;
+  margin: 0 0 12px;
+  padding: 16px;
+  font: inherit;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+}
+
+.hint {
+  color: #555;
+  font-size: 0.9em;
+}

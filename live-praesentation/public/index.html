@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live-Präsentation</title>
+  <link rel="stylesheet" href="/reveal/reveal.css">
+  <link rel="stylesheet" href="/reveal/theme/white.css">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="banner" hidden></div>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <section>
+        <h1>Unser Thema</h1>
+        <p>Gruppe X · Vorlesung Y · Wintersemester 2026/27</p>
+      </section>
+
+      <!-- Interaktive Folie: data-question muss zu einer id in questions.js passen -->
+      <section data-question="q1">
+        <h2 class="q-title"></h2>
+        <div class="live">
+          <div class="results"></div>
+          <div class="join">
+            <img src="/qr.svg" alt="QR-Code zur Abstimmung">
+            <p class="vote-url"></p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Eine ganz normale Folie</h2>
+        <ul>
+          <li>Hier kommt euer Inhalt hin</li>
+          <li>Auf normalen Folien ist keine Frage offen</li>
+        </ul>
+      </section>
+
+      <section data-question="q2">
+        <h2 class="q-title"></h2>
+        <div class="live">
+          <div class="results"></div>
+          <div class="join">
+            <img src="/qr.svg" alt="QR-Code zur Abstimmung">
+            <p class="vote-url"></p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Danke!</h2>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="/reveal/reveal.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/presenter.js"></script>
+</body>
+</html>

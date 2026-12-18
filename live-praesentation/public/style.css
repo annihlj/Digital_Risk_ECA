@@ -1,0 +1,85 @@
+#banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  padding: 8px 16px;
+  background: #b00020;
+  color: #fff;
+  font: 16px/1.4 system-ui, sans-serif;
+  text-align: center;
+}
+
+.reveal .q-title {
+  font-size: 1.2em;
+  text-transform: none;
+}
+
+.reveal .live {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 48px;
+  align-items: center;
+  text-align: left;
+}
+
+.reveal .join {
+  text-align: center;
+}
+
+.reveal .join img {
+  width: 280px;
+  height: 280px;
+  margin: 0;
+}
+
+.reveal .vote-url {
+  font-size: 0.5em;
+  margin: 8px 0 0;
+  word-break: break-all;
+}
+
+.reveal .bar-row {
+  display: grid;
+  grid-template-columns: 260px 1fr 60px;
+  gap: 16px;
+  align-items: center;
+  margin: 14px 0;
+  font-size: 0.6em;
+}
+
+.reveal .bar-track {
+  height: 36px;
+  background: #eee;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.reveal .bar {
+  height: 100%;
+  background: #2a76dd;
+  transition: width 0.4s ease;
+}
+
+.reveal .bar-count {
+  text-align: right;
+  font-weight: 700;
+}
+
+.reveal .cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  align-items: center;
+  font-size: 0.8em;
+  line-height: 1.2;
+  max-height: 420px;
+  overflow: hidden;
+}
+
+.reveal .total {
+  font-size: 0.45em;
+  color: #666;
+  margin-top: 16px;
+}

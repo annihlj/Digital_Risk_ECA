@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Digital_Risk_ECA",
+			"path": "."
+		},
+		{
+			"name": "public",
+			"path": "../live-praesentation/live-praesentation/public"
+		},
+		{
+			"name": "node_modules",
+			"path": "../live-praesentation/live-praesentation/node_modules"
+		}
+	],
+	"settings": {}
+}
